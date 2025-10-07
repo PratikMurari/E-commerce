@@ -1,8 +1,13 @@
 import React from 'react'
+import CartItems from '../components/CartItems/CartItems'
+import Footer from '../components/Footer/Footer'
 
 export const Cart = () => {
   return (
-    <div>Cart</div>
+    <div>
+      <CartItems/>
+      <Footer/>
+    </div>
   )
 }
 
